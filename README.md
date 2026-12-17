@@ -96,3 +96,10 @@ infer the type through file suffixes:
 ```bash
 askt <ask-source> -o <file use standard suffix>
 ```
+
+## Prerequisites
+
+| Type | Requisites |
+| ---- | ---------- |
+| C compiler | C99, No extensions required |
+| NASM | NASM 3.00 |
