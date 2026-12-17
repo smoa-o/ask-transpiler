@@ -19,24 +19,24 @@ and unmistakably hardware.
 
 ```ask
 module counter(bit clk, bit rst_n, out bits<8> cnt) {
-	when (posedge clk || negedge rst_n) {
-		if (!rst_n) cnt = 0;
-		else cnt = cnt + 1;
-	}
+    when (posedge clk || negedge rst_n) {
+        if (!rst_n) cnt = 0;
+        else cnt = cnt + 1;
+    }
 }
 ```
 
 Verilog equivalent:
 ```verilog
 module counter(
-	input wire clk,
-	input wire rst_n,
-	output reg [7:0] cnt
+    input wire clk,
+    input wire rst_n,
+    output reg [7:0] cnt
 );
-	always @(posedge clk or negedge rst_n) {
-		if (!rst_n) cnt <= 0;
-		else cnt <= cnt + 1;
-	}
+    always @(posedge clk or negedge rst_n) {
+        if (!rst_n) cnt <= 0;
+        else cnt <= cnt + 1;
+    }
 endmodule
 ```
 
