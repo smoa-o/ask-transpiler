@@ -39,5 +39,5 @@ beginner issues.
 
 ## Footer
 
-> This file **used** and **modifying** the repository:
+> This file **used** and **modified** the repository:
 > `https://github.com/nayafia/contributing-template`
