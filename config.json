@@ -1,0 +1,23 @@
+{
+	"basic": {
+		"status": "in development"
+	}, "project": {
+		"version": "0.0.1",
+		"name": "AskTranspiler",
+		"description": "the official transpiler implementation of ask language"
+	}, "directories": {
+		"application": "app"
+	}, "targets": {
+		"application": "askt"
+	}, "attribute": {
+		"application": {
+			"c": {
+				"standard": 17,
+				"requisites": {
+					"standard": true,
+					"extensions": false
+				}
+			}
+		}
+	}
+}
