@@ -12,7 +12,7 @@
 	}, "attribute": {
 		"application": {
 			"c": {
-				"standard": 99,
+				"standard": 23,
 				"requisites": {
 					"standard": true,
 					"extensions": false

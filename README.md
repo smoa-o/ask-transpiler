@@ -114,5 +114,5 @@ askt <ask-source> -o <file use standard suffix>
 
 | Type | Requisites |
 | ---- | ---------- |
-| C compiler | C99, No extensions required |
+| C compiler | C23, No extensions required |
 | NASM | NASM 3.00 |
