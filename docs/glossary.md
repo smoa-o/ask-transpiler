@@ -8,6 +8,7 @@
 - **MTS** -- **M**anual **T**est **S**uccessful.
 - **MTU** -- **M**anual **T**est **U**nsuccessful.
 - **NTR** -- **N**o **T**est **R**equired, default test-type.
+- **NTT** -- **N**o **T**esting **T**emporarily.
 
 *real e.g.*
 ```git-commit
