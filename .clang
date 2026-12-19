@@ -1,0 +1,7 @@
+-Wno-missing-prototypes
+-Wno-pre-c23-compat
+-Wno-declaration-after-statement
+-Wno-unsafe-buffer-usage
+-Wno-pre-c11-compat
+-Wno-padded
+-Wno-cast-qual
