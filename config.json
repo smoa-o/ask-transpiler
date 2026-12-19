@@ -6,9 +6,16 @@
 		"name": "AskTranspiler",
 		"description": "the official transpiler implementation of ask language"
 	}, "directories": {
-		"application": "app"
+		"application": "app",
+		"include": {
+			"self": "include",
+			"this": "askt"
+		}
 	}, "targets": {
-		"application": "askt"
+		"application": "askt",
+		"include": {
+			"this": "askt_dev"
+		}
 	}, "attribute": {
 		"application": {
 			"c": {
@@ -16,6 +23,20 @@
 				"requisites": {
 					"standard": true,
 					"extensions": false
+				}
+			}, "optimization": {
+				"level": 2
+			}
+		}, "include": {
+			"this": {
+				"c": {
+					"standard": 23,
+					"requisites": {
+						"standard": true,
+						"extensions": false
+					}
+				}, "optimization": {
+					"level": 2
 				}
 			}
 		}

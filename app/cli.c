@@ -11,6 +11,9 @@
  * See the License for the specific language governing permissions and
  * limitations under the License.
  */
+#include "askt/debug.h"
+
 int main() {
+	askt_debug("In CLI main");
 	return 0;
 }
