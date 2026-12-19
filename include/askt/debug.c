@@ -16,9 +16,7 @@
 #include <stdio.h>
 #include <stdarg.h>
 
-void _askt_debug_impl(struct askt_source_location loc, const char* fmt, ...)
-	ASKT_ATTR(format(printf, 2, 3))
-{
+void _askt_debug_impl(struct askt_source_location loc, const char* fmt, ...) {
 #ifndef NDEBUG
 	printf("[%s:%d] ", loc.filename, loc.line);
 	va_list args;
