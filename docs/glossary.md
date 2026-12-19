@@ -9,6 +9,8 @@
 - **MTU** -- **M**anual **T**est **U**nsuccessful.
 - **NTR** -- **N**o **T**est **R**equired, default test-type.
 - **NTT** -- **N**o **T**esting **T**emporarily.
+- **CNE** -- **C**ompile **N**o **E**rror
+- **CHE** -- **C**ompile **H**as **E**rror
 
 *real e.g.*
 ```git-commit
