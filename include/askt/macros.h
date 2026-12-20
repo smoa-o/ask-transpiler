@@ -27,4 +27,15 @@ INCLUDE_ASKT_MACROS_H
 
 #define ASKT_INLINE ASKT_ATTR(always_inline)
 
+#ifdef NDEBUG
+#define ASKT_WHEN_DEBUG(...)
+#define ASKT_WHEN_NDEBUG(...) __VA_ARGS__
+#else
+#define ASKT_WHEN_DEBUG(...) __VA_ARGS__
+#define ASKT_WHEN_NDEBUG(...)
+#endif
+
+#define ASKT_LPAREN (
+#define ASKT_RPAREN )
+
 #endif
