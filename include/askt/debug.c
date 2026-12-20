@@ -18,7 +18,7 @@
 
 void _askt_debug_impl(struct askt_source_location loc, const char* fmt, ...) {
 #ifndef NDEBUG
-	printf("[%s:%d] ", loc.filename, loc.line);
+	printf("[%s:%u] ", loc.filename, loc.line);
 	va_list args;
 	va_start(args, fmt);
 	vprintf(fmt, args);

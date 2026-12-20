@@ -5,3 +5,4 @@
 -Wno-pre-c11-compat
 -Wno-padded
 -Wno-cast-qual
+-Wno-reserved-identifier
